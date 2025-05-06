@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,7 +62,15 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				// NeuroBridge custom colors
+				lavender: '#E5DEFF',
+				mint: '#F2FCE2',
+				skyblue: '#D3E4FD',
+				peach: '#FDE1D3',
+				softpink: '#FFDEE2',
+				softyellow: '#FEF7CD',
+				primarypurple: '#9b87f5',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -84,11 +93,29 @@ export default {
 					to: {
 						height: '0'
 					}
+				},
+				'pulse-gentle': {
+					'0%, 100%': { transform: 'scale(1)' },
+					'50%': { transform: 'scale(1.05)' }
+				},
+				'float': {
+					'0%, 100%': { transform: 'translateY(0)' },
+					'50%': { transform: 'translateY(-10px)' }
+				},
+				'spin-slow': {
+					'0%': { transform: 'rotate(0deg)' },
+					'100%': { transform: 'rotate(360deg)' }
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'pulse-gentle': 'pulse-gentle 3s ease-in-out infinite',
+				'float': 'float 4s ease-in-out infinite',
+				'spin-slow': 'spin-slow 8s linear infinite'
+			},
+			fontFamily: {
+				sans: ['var(--font-nunito)', 'sans-serif']
 			}
 		}
 	},
