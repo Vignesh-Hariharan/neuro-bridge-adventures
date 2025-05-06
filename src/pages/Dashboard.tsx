@@ -1,5 +1,5 @@
 
-import { BookOpen, Award, ChartBar, Settings, Calendar, ArrowRight, Star } from "lucide-react";
+import { BookOpen, Award, ChartBar, Settings, Calendar, ArrowRight, Star, Briefcase, Banknote } from "lucide-react";
 import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import Avatar from "@/components/common/Avatar";
