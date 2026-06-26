@@ -1,80 +1,46 @@
-# Welcome to your Lovable project
+# NeuroBridge Adventures
 
-## Project info
+A side project exploring how game mechanics can make social skill-building more accessible for introverts and neurodiverse individuals.
 
-**URL**: https://lovable.dev/projects/f24c4f14-e0ea-451d-8ef5-db47d704a046
+> **Side project context:** I built this outside my data engineering work to scratch a product design itch — specifically, whether gamification could lower the barrier for people who find social situations anxiety-inducing. The app was scaffolded using [Lovable.dev](https://lovable.dev) for rapid UI prototyping; I contributed the concept design, game logic (dialogue trees, scoring mechanics), and content.
 
-## How can I edit this code?
+## The Idea
 
-There are several ways of editing your application.
+Most social skills apps feel clinical — they're basically flashcards. NeuroBridge frames the same learning as low-stakes narrative games:
 
-**Use Lovable**
+- **Café Conversations** — Navigate a coffee shop interaction, choosing how to respond to escalating social cues. A social meter tracks how well the conversation is going.
+- **Interview Quest** — Practice common interview scenarios with branching dialogue, building confidence through repetition rather than pressure.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/f24c4f14-e0ea-451d-8ef5-db47d704a046) and start prompting.
+The premise: if you can practice conversation in a game where failure has no consequences, the skill transfer to real life is easier.
 
-Changes made via Lovable will be committed automatically to this repo.
+## Stack
 
+- **Framework:** React + TypeScript + Vite
+- **UI:** shadcn/ui + Tailwind CSS
+- **Scaffolding:** Lovable.dev (AI-assisted rapid prototyping)
+- **Routing:** React Router
 
+## Status
 
-**Use your preferred IDE**
+Early prototype. Current games are playable but limited — dialogue trees are hardcoded, user progress is in-memory only (resets on refresh), and several planned games ("Budget Buddies", "Calm Quest") are stubs.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+What works:
+- Café Conversations full playthrough with social meter
+- Interview Quest basic flow
+- Dashboard showing static progress snapshot
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+What's next (if I return to this):
+- Persist progress to localStorage or a backend
+- Implement the remaining game modules
+- Add accessibility features (screen reader support, reduced motion)
 
-Follow these steps:
+## Running Locally
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
+## Why I Built This
 
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/f24c4f14-e0ea-451d-8ef5-db47d704a046) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-
-
-
-To connect a domain, navigate to Project > Settings > Domains and click **Connect Domain.**
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Data engineering is my day job and what I'm most serious about professionally. But I find it useful to occasionally build something completely outside that domain — it keeps product thinking sharp and reminds me what it's like to be a user, not just a data pipeline builder.
