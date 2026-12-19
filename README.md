@@ -2,7 +2,7 @@
 
 A side project exploring how game mechanics can make social skill-building more accessible for introverts and neurodiverse individuals.
 
-> **Side project context:** I built this outside my data engineering work to scratch a product design itch — specifically, whether gamification could lower the barrier for people who find social situations anxiety-inducing. The app was scaffolded using [Lovable.dev](https://lovable.dev) for rapid UI prototyping; I contributed the concept design, game logic (dialogue trees, scoring mechanics), and content.
+> **Side project context:** A product-concept prototype I built outside my data work, to test whether gamification could lower the barrier for people who find social situations anxiety-inducing. I used Lovable to get a clickable UI quickly; the concept, game logic (dialogue trees, scoring mechanics) and content are mine.
 
 ## The Idea
 
@@ -17,8 +17,8 @@ The premise: if you can practice conversation in a game where failure has no con
 
 - **Framework:** React + TypeScript + Vite
 - **UI:** shadcn/ui + Tailwind CSS
-- **Scaffolding:** Lovable.dev (AI-assisted rapid prototyping)
 - **Routing:** React Router
+- **Prototyping:** Lovable (UI scaffold)
 
 ## Status
 
