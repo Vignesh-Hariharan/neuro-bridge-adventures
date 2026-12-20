@@ -2,7 +2,7 @@
 
 A side project exploring how game mechanics can make social skill-building more accessible for introverts and neurodiverse individuals.
 
-> **Side project context:** A product-concept prototype I built outside my data work, to test whether gamification could lower the barrier for people who find social situations anxiety-inducing. I used Lovable to get a clickable UI quickly; the concept, game logic (dialogue trees, scoring mechanics) and content are mine.
+> **Side project context:** A product-concept prototype I built in May 2025, outside my data work, to test whether gamification could lower the barrier for people who find social situations anxiety-inducing. I used Lovable to get a clickable UI quickly; the concept, game logic (dialogue trees, scoring mechanics) and content are mine.
 
 ## The Idea
 
@@ -43,4 +43,4 @@ npm run dev
 
 ## Why I Built This
 
-Data engineering is my day job and what I'm most serious about professionally. But I find it useful to occasionally build something completely outside that domain — it keeps product thinking sharp and reminds me what it's like to be a user, not just a data pipeline builder.
+Analytics and BI is my day job and what I'm most serious about professionally. But I find it useful to occasionally build something completely outside that domain. It keeps product thinking sharp and reminds me what it's like to be the user, not the person reading the dashboard.
