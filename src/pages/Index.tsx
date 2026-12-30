@@ -63,7 +63,6 @@ const Index = () => {
             
             <div className="relative">
               <div className="w-full h-[300px] md:h-[400px] bg-white/50 backdrop-blur-md rounded-2xl overflow-hidden shadow-lg relative">
-                {/* This would be a screenshot or illustration of the app */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="text-center">
                     <p className="text-lg font-medium text-gray-500">Platform Preview</p>
