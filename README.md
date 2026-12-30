@@ -36,6 +36,8 @@ What's next (if I return to this):
 
 ## Running Locally
 
+Requires Node.js 20 or newer.
+
 ```bash
 npm install
 npm run dev
